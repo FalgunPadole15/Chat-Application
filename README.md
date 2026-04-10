@@ -19,5 +19,5 @@ MENTOR: NEELA SANTOSH
 -  Join/leave notifications for all users
 -  Responsive design (works on mobile too)
 
--  Output URL
+## Output URL
 -  
