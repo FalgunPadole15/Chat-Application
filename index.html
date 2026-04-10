@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>💬 Real-Time Chat App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ====== JOIN SCREEN ====== -->
+    <div class="join-screen" id="joinScreen">
+      <div class="join-box">
+        <div class="logo">💬</div>
+        <h1>ChatApp</h1>
+        <p>Enter your name to join the chat</p>
+        <input
+          type="text"
+          id="usernameInput"
+          placeholder="Your name..."
+          maxlength="20"
+          autofocus
+        />
+        <button id="joinBtn">Join Chat →</button>
+      </div>
+    </div>
+
+    <!-- ====== CHAT SCREEN ====== -->
+    <div class="chat-screen hidden" id="chatScreen">
+
+      <!-- Sidebar: Online Users -->
+      <div class="sidebar">
+        <div class="sidebar-header">
+          <span>💬 ChatApp</span>
+        </div>
+        <div class="online-section">
+          <p class="section-label">🟢 Online Users</p>
+          <ul id="userList"></ul>
+        </div>
+      </div>
+
+      <!-- Main Chat Area -->
+      <div class="chat-area">
+
+        <!-- Top Bar -->
+        <div class="chat-header">
+          <div>
+            <h2>General Room</h2>
+            <span id="onlineCount">0 online</span>
+          </div>
+          <button class="leave-btn" id="leaveBtn">Leave</button>
+        </div>
+
+        <!-- Messages -->
+        <div class="messages-box" id="messagesBox">
+          <div class="welcome-msg">
+            Welcome to the chat! Say hello 👋
+          </div>
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator hidden" id="typingIndicator">
+          <span id="typingText">Someone is typing...</span>
+        </div>
+
+        <!-- Message Input -->
+        <div class="input-area">
+          <input
+            type="text"
+            id="messageInput"
+            placeholder="Type a message..."
+            maxlength="500"
+          />
+          <button id="sendBtn">Send ➤</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Socket.io client (loaded from server automatically) -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
