@@ -24,4 +24,4 @@ MENTOR: NEELA SANTOSH
 -  Responsive design (works on mobile too)
 
 ## Output URL
--  ![Image](https://github.com/user-attachments/assets/ecbff795-40ac-46f1-ab12-98fd2a1dc763)
+![Image](https://github.com/user-attachments/assets/5c491dd0-bd95-40c4-906b-9dfb35e0875e)
